@@ -19,7 +19,7 @@ function UserForm() {
           type="text"
           name="firstname"
           id="firstname"
-          value={undefined}
+          value={firstName}
           onChange={(e) => {
             setFirstName(e.target.value);
           }}
